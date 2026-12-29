@@ -1,0 +1,224 @@
+[
+ {
+  "family": "Alfa Slab One",
+  "file": "AlfaSlabOne-Regular.ttf",
+  "bytes": 97376,
+  "sha256": "28664afa698a3393bd5a29eec750230a0645c5301d62200e5f2d3a027fb2299d"
+ },
+ {
+  "family": "Antonio",
+  "file": "Antonio-wght.ttf",
+  "bytes": 74104,
+  "sha256": "9e95a2258ecdf3e45c72c5bbea1c4cd350e8f7bebc87c9dba53b29b1890b8903"
+ },
+ {
+  "family": "Barlow",
+  "file": "Barlow-Regular.ttf",
+  "bytes": 104068,
+  "sha256": "95aa02c7c43096e0dd44d787ba6216864a67157e402adab59b35572e0c1577ea"
+ },
+ {
+  "family": "Bungee",
+  "file": "Bungee-Regular.ttf",
+  "bytes": 118996,
+  "sha256": "c4f5361ce120af3e6b9156d0bf379fa19cda2ea0cd18ac01fd99596c6bf66e3f"
+ },
+ {
+  "family": "Bungee Inline",
+  "file": "BungeeInline-Regular.ttf",
+  "bytes": 152376,
+  "sha256": "5a07361627376971fa195e8500ec0fc5e0daf7df2f94ba8eb30d1b10ed7e0375"
+ },
+ {
+  "family": "Caveat",
+  "file": "Caveat-wght.ttf",
+  "bytes": 403648,
+  "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+ },
+ {
+  "family": "Cinzel",
+  "file": "Cinzel-wght.ttf",
+  "bytes": 125468,
+  "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
+ },
+ {
+  "family": "Comfortaa",
+  "file": "Comfortaa-wght.ttf",
+  "bytes": 201756,
+  "sha256": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3"
+ },
+ {
+  "family": "Dancing Script",
+  "file": "DancingScript-wght.ttf",
+  "bytes": 133636,
+  "sha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c"
+ },
+ {
+  "family": "Fira Sans",
+  "file": "FiraSans-Regular.ttf",
+  "bytes": 456996,
+  "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23"
+ },
+ {
+  "family": "Fredoka",
+  "file": "Fredoka-wdth,wght.ttf",
+  "bytes": 159184,
+  "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+ },
+ {
+  "family": "Great Vibes",
+  "file": "GreatVibes-Regular.ttf",
+  "bytes": 457588,
+  "sha256": "8d509802186f1b51572531ecf313e8098f9a5bfdfaca93f0c9b34467f9982d15"
+ },
+ {
+  "family": "Josefin Sans",
+  "file": "JosefinSans-wght.ttf",
+  "bytes": 118588,
+  "sha256": "9255abdb5f393bc51e101abbd07a716a977fd3e15472b1b84b260f426a342bfd"
+ },
+ {
+  "family": "Kanit",
+  "file": "Kanit-Regular.ttf",
+  "bytes": 173148,
+  "sha256": "27170c049660b2f962d3ed28441fd20f4c743503ca031fec9c2b4542d6c52736"
+ },
+ {
+  "family": "Kaushan Script",
+  "file": "KaushanScript-Regular.ttf",
+  "bytes": 210672,
+  "sha256": "6d8d379d9bba98178bee476d68114c8f83812c18005ecccf679e70f60e03d8f6"
+ },
+ {
+  "family": "Lora",
+  "file": "Lora-wght.ttf",
+  "bytes": 212196,
+  "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
+ },
+ {
+  "family": "Merriweather",
+  "file": "Merriweather-opsz,wdth,wght.ttf",
+  "bytes": 4628080,
+  "sha256": "d0ed0e359e396af7ad05e73dffd11a3a4c326ea0d0283c56bd9361cb2cc86a96"
+ },
+ {
+  "family": "Monoton",
+  "file": "Monoton-Regular.ttf",
+  "bytes": 51604,
+  "sha256": "951c4cea65ffede784a7c9672feec5d329a7e1e12216c42d53ecf36c90d04dea"
+ },
+ {
+  "family": "Nunito",
+  "file": "Nunito-wght.ttf",
+  "bytes": 276932,
+  "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+ },
+ {
+  "family": "Orbitron",
+  "file": "Orbitron-wght.ttf",
+  "bytes": 38576,
+  "sha256": "f42db2dd16e642258e35782916eceb1dcdbea06fb958d77ad71dc5963587e8fd"
+ },
+ {
+  "family": "Oswald",
+  "file": "Oswald-wght.ttf",
+  "bytes": 172088,
+  "sha256": "5b38c246e255a12f5712d640d56bcced0472466fc68983d2d0410ec0457c2817"
+ },
+ {
+  "family": "Patrick Hand",
+  "file": "PatrickHand-Regular.ttf",
+  "bytes": 214772,
+  "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc"
+ },
+ {
+  "family": "Paytone One",
+  "file": "PaytoneOne-Regular.ttf",
+  "bytes": 114648,
+  "sha256": "1c07073b0b578199b54c7866d55e2b631d285e8aa4bb4fbc08809d980cd49b14"
+ },
+ {
+  "family": "Playfair Display",
+  "file": "PlayfairDisplay-wght.ttf",
+  "bytes": 300724,
+  "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6"
+ },
+ {
+  "family": "Poppins",
+  "file": "Poppins-Regular.ttf",
+  "bytes": 160316,
+  "sha256": "7e65201e9b79159e2300267cc885e16c8dcef2424cdfa09a29bfb0980a94a7ba"
+ },
+ {
+  "family": "Press Start 2P",
+  "file": "PressStart2P-Regular.ttf",
+  "bytes": 118204,
+  "sha256": "034c77f1f05ec89421e4a63f0e3a4ca1ecf852cc6d2bf611f126f275728e017d"
+ },
+ {
+  "family": "Quicksand",
+  "file": "Quicksand-wght.ttf",
+  "bytes": 124824,
+  "sha256": "39c9b64223561f56aaff6062a6f04063c4fc86809ad6768722c06614d977e1cc"
+ },
+ {
+  "family": "Raleway",
+  "file": "Raleway-wght.ttf",
+  "bytes": 312352,
+  "sha256": "8bbcc3eb8275c388f4bcd998832f8a4b943eadbaf6a595205312774b5951aefb"
+ },
+ {
+  "family": "Righteous",
+  "file": "Righteous-Regular.ttf",
+  "bytes": 43104,
+  "sha256": "2ffb3fe5c27d7e6571210b800448c4e234e651b46c6b4426c1bb567e5341348a"
+ },
+ {
+  "family": "Roboto",
+  "file": "Roboto-wdth,wght.ttf",
+  "bytes": 488584,
+  "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134"
+ },
+ {
+  "family": "Russo One",
+  "file": "RussoOne-Regular.ttf",
+  "bytes": 39124,
+  "sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df"
+ },
+ {
+  "family": "Shrikhand",
+  "file": "Shrikhand-Regular.ttf",
+  "bytes": 220804,
+  "sha256": "8ba32f6d6a96fb8dbc92fc1acfbc4d2123d5348063d89b2c3dd784e7afcb81af"
+ },
+ {
+  "family": "Sigmar One",
+  "file": "SigmarOne-Regular.ttf",
+  "bytes": 172512,
+  "sha256": "0817eb698a5c4aac2c07bb84be1ead806494c489da468db23f5ffd9bcf3f0970"
+ },
+ {
+  "family": "Squada One",
+  "file": "SquadaOne-Regular.ttf",
+  "bytes": 19072,
+  "sha256": "5b34a1633dbc48db3835d8a847bc475e6e0267121d3435854729ba4b407a05df"
+ },
+ {
+  "family": "Teko",
+  "file": "Teko-wght.ttf",
+  "bytes": 292108,
+  "sha256": "d1321889f262bbbff632e7976349853399cd097b6f382d4b19790c915c13c1ae"
+ },
+ {
+  "family": "Titan One",
+  "file": "TitanOne-Regular.ttf",
+  "bytes": 55712,
+  "sha256": "563ff6de179bbd44bcd7d2a6c448d6dc3bf935834237cf1250e506e65cd86ff1"
+ },
+ {
+  "family": "VT323",
+  "file": "VT323-Regular.ttf",
+  "bytes": 153116,
+  "sha256": "cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d"
+ }
+]
